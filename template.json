@@ -1,5 +1,5 @@
 {
-  "name": "AnythingLLM v1 Private AI Workspace (RAG + Agents)",
+  "name": "AnythingLLM Private AI Workspace (RAG + Agents)",
   "description": "Chat with your documents, RAG and AI agents. Password on by default.",
   "category": "AI/ML",
   "tags": [
@@ -103,5 +103,6 @@
       }
     }
   },
-  "buckets": []
+  "buckets": [],
+  "idSeed": "AnythingLLM v1 Private AI Workspace (RAG + Agents)"
 }

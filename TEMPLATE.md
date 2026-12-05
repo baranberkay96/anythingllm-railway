@@ -1,10 +1,10 @@
-# AnythingLLM v1 Private AI Workspace (RAG + Agents): Railway template spec
+# AnythingLLM Private AI Workspace (RAG + Agents): Railway template spec
 
 ## Listing
 
 | Field | Value |
 |---|---|
-| Name | **AnythingLLM v1 Private AI Workspace (RAG + Agents)** (major version of the pinned 1.20.0) |
+| Name | **AnythingLLM Private AI Workspace (RAG + Agents)** (major version of the pinned 1.20.0) |
 | Description | Chat with your documents, RAG and AI agents. Password on by default. (68 chars) |
 | Category | AI/ML |
 | Tags | anythingllm, rag, llm, ai-agents, chat-with-documents, lancedb, openai, anthropic, ollama, self-hosted |
